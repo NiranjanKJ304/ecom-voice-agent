@@ -60,8 +60,11 @@ Backend Tools Dispatcher
 │   └── incident_notes_q4.md
 ├── .env.example              # Environment variables template
 ├── requirements.txt          # Python dependencies
+├── TECHNICAL_ARCHITECTURE.md # Deep-dive technical working & pipeline internals
 └── README.md
 ```
+
+> 📖 **Deep Dive**: For full details on the audio pipeline, WebSocket message schemas, Gemini Live session management, and ACID transaction boundaries, see [TECHNICAL_ARCHITECTURE.md](TECHNICAL_ARCHITECTURE.md).
 
 ---
 
